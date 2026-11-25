@@ -1120,10 +1120,10 @@ if (workitem.getItemValueInteger('$file.count')==0) {
     </bpmndi:BPMNPlane>
     <bpmndi:BPMNPlane bpmnElement="collaboration_1" id="BPMNPlane_F9MYwA">
       <bpmndi:BPMNShape bpmnElement="participant_b0ZB6w" id="BPMNShape_YhSHww">
-        <dc:Bounds height="1540.0" width="3700.0" x="140.0" y="60.0"/>
+        <dc:Bounds height="730.0" width="2790.0" x="140.0" y="60.0"/>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape bpmnElement="lane_lzK15Q" id="BPMNShape_smVZkw">
-        <dc:Bounds height="1540.0" width="3670.0" x="170.0" y="60.0"/>
+        <dc:Bounds height="730.0" width="2760.0" x="170.0" y="60.0"/>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape bpmnElement="event_5jEfXg" id="BPMNShape_yfRPcA">
         <dc:Bounds height="36.0" width="36.0" x="317.0" y="337.0"/>
